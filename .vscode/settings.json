@@ -1,0 +1,6 @@
+{
+  "code-runner.executorMap": {
+    "python": "\"C:\\Users\\Gabriele\\ProgettiVSCODE\\DiscordNotifyBot\\DiscordNotifyBot\\.venv\\Scripts\\python.exe\" -u"
+  },
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+}

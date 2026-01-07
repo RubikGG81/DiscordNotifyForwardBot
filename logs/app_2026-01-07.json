@@ -1,0 +1,104 @@
+[
+  {
+    "timestamp": "15:33:53",
+    "level": "INFO",
+    "message": "Configurazione caricata da config.ini",
+    "datetime": "2026-01-07T15:33:53.670295"
+  },
+  {
+    "timestamp": "15:34:06",
+    "level": "INFO",
+    "message": "Monitoraggio avviato",
+    "datetime": "2026-01-07T15:34:06.692945"
+  },
+  {
+    "timestamp": "15:34:07",
+    "level": "INFO",
+    "message": "Bot Telegram avviato e in ascolto.",
+    "datetime": "2026-01-07T15:34:07.768142"
+  },
+  {
+    "timestamp": "15:34:14",
+    "level": "INFO",
+    "message": "Fermando il bot Telegram...",
+    "datetime": "2026-01-07T15:34:14.334351"
+  },
+  {
+    "timestamp": "15:34:14",
+    "level": "INFO",
+    "message": "Bot Telegram fermato.",
+    "datetime": "2026-01-07T15:34:14.342698"
+  },
+  {
+    "timestamp": "15:34:14",
+    "level": "INFO",
+    "message": "Monitoraggio fermato",
+    "datetime": "2026-01-07T15:34:14.348621"
+  },
+  {
+    "timestamp": "15:34:21",
+    "level": "INFO",
+    "message": "Area selezionata: 1226,18 - 1638x1363",
+    "datetime": "2026-01-07T15:34:21.007313"
+  },
+  {
+    "timestamp": "15:34:24",
+    "level": "INFO",
+    "message": "Monitoraggio avviato",
+    "datetime": "2026-01-07T15:34:24.126655"
+  },
+  {
+    "timestamp": "15:34:24",
+    "level": "INFO",
+    "message": "Bot Telegram avviato e in ascolto.",
+    "datetime": "2026-01-07T15:34:24.586586"
+  },
+  {
+    "timestamp": "15:34:26",
+    "level": "INFO",
+    "message": "Nuovo messaggio rilevato: Log Attivita...",
+    "datetime": "2026-01-07T15:34:26.109070"
+  },
+  {
+    "timestamp": "15:34:26",
+    "level": "SUCCESS",
+    "message": "Notifica Telegram inviata con successo.",
+    "datetime": "2026-01-07T15:34:26.343180"
+  },
+  {
+    "timestamp": "15:34:26",
+    "level": "INFO",
+    "message": "Nuovo messaggio rilevato: Log...",
+    "datetime": "2026-01-07T15:34:26.351721"
+  },
+  {
+    "timestamp": "15:34:26",
+    "level": "SUCCESS",
+    "message": "Notifica Telegram inviata con successo.",
+    "datetime": "2026-01-07T15:34:26.557347"
+  },
+  {
+    "timestamp": "15:34:39",
+    "level": "INFO",
+    "message": "Fermando il bot Telegram...",
+    "datetime": "2026-01-07T15:34:39.405541"
+  },
+  {
+    "timestamp": "15:34:39",
+    "level": "INFO",
+    "message": "Bot Telegram fermato.",
+    "datetime": "2026-01-07T15:34:39.415034"
+  },
+  {
+    "timestamp": "15:34:39",
+    "level": "INFO",
+    "message": "Monitoraggio fermato",
+    "datetime": "2026-01-07T15:34:39.421078"
+  },
+  {
+    "timestamp": "15:39:33",
+    "level": "INFO",
+    "message": "Configurazione caricata da config.ini",
+    "datetime": "2026-01-07T15:39:33.622365"
+  }
+]
