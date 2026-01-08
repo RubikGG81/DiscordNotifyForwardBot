@@ -1,2 +1,2 @@
 # DiscordNotifyBot
-Bot capturing msg from discord realtime, forwarding to Telgram group. (options: Trading exchange integrated service)
+Bot capturing messages from any discord channel in realtime, forwarding to Telgram group. Optionally can send trading signals to exchanges API's
